@@ -1,0 +1,12 @@
+/build*/
+/dist/
+/lab/data/
+__pycache__/
+*.pyc
+.DS_Store
+.vs/
+*.user
+/editor.png
+
+/deps/
+/report/

@@ -1,0 +1,14 @@
+Stress peak 1.52937, bytes per engine 4716
+Working set 3391488 bytes, private 516096 bytes
+1 x Clean Mono 2.25606% of one core, sum -1147.8
+Working set 3403776 bytes, private 524288 bytes
+1 x Clean Dual 4.13662% of one core, sum -2796.15
+Working set 3403776 bytes, private 524288 bytes
+1 x Boost Mono 4.92806% of one core, sum 2515.44
+Working set 3403776 bytes, private 524288 bytes
+1 x Boost Dual 10.625% of one core, sum 3972.72
+Working set 3403776 bytes, private 524288 bytes
+8 x Mixed Mono 23.5996% of one core, sum -3778.4
+Working set 3436544 bytes, private 565248 bytes
+8 x Mixed Dual 43.1404% of one core, sum -5642.35
+Working set 3436544 bytes, private 565248 bytes

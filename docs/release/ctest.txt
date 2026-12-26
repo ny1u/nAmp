@@ -1,0 +1,10 @@
+Internal ctest changing into directory: build
+Test project build
+    Start 1: engine
+1/2 Test #1: engine ...........................   Passed    2.85 sec
+    Start 2: editor
+2/2 Test #2: editor ...........................   Passed    1.25 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   4.11 sec

@@ -1,0 +1,46 @@
+audio_s -1 working_set 2834432 private 487424
+48000 Hz latency 0
+audio_s 0 working_set 10440704 private 2543616
+audio_s 60 working_set 10588160 private 2543616
+audio_s 120 working_set 10588160 private 2543616
+audio_s 180 working_set 10588160 private 2543616
+audio_s 240 working_set 10588160 private 2543616
+audio_s 300 working_set 10588160 private 2543616
+audio_s 360 working_set 10588160 private 2543616
+audio_s 420 working_set 10588160 private 2543616
+audio_s 480 working_set 10588160 private 2543616
+audio_s 540 working_set 10588160 private 2543616
+audio_s 600 working_set 10588160 private 2543616
+audio_s 660 working_set 10588160 private 2543616
+audio_s 720 working_set 10539008 private 2453504
+audio_s 780 working_set 10539008 private 2453504
+audio_s 840 working_set 10539008 private 2453504
+audio_s 900 working_set 10539008 private 2453504
+audio_s 960 working_set 10539008 private 2453504
+audio_s 1020 working_set 10539008 private 2453504
+audio_s 1080 working_set 10539008 private 2453504
+audio_s 1140 working_set 10543104 private 2457600
+audio_s 1200 working_set 10543104 private 2457600
+audio_s 1260 working_set 10543104 private 2457600
+audio_s 1320 working_set 10543104 private 2457600
+audio_s 1380 working_set 10543104 private 2457600
+audio_s 1440 working_set 10543104 private 2457600
+audio_s 1500 working_set 10543104 private 2457600
+audio_s 1560 working_set 10543104 private 2457600
+audio_s 1620 working_set 10543104 private 2457600
+audio_s 1680 working_set 10543104 private 2457600
+audio_s 1740 working_set 10551296 private 2465792
+audio_s 1800 working_set 10551296 private 2465792
+88200 Hz latency 0
+96000 Hz latency 0
+176400 Hz latency 0
+192000 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+44100 Hz latency 0
+audio_s -2 working_set 7008256 private 1515520

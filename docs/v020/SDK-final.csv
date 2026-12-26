@@ -1,0 +1,9 @@
+model,routing,train_index,frames,max_abs_error,bit_equal
+Blues,Mono,105,617400,0.0,1
+Clean,Dual,0,617400,0.0,1
+Boost,Dual,52,617400,0.0,1
+Blues,Dual,104,617400,0.0,1
+Rock,Dual,156,617400,0.0,1
+Lead,Dual,208,617400,0.0,1
+Heavy,Dual,260,617400,0.0,1
+Bass,Dual,312,617400,0.0,1

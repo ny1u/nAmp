@@ -12,4 +12,4 @@ Windows 10 or 11 x64 with a 64-bit VST3 host. Apple Silicon with a native host a
 
 Windows installers are unsigned. Mac plug-ins use ad hoc signing. Packages are unsigned and not notarized. Gatekeeper may block installation. Verify the SHA-256 checksum and keep system protections enabled.
 
-Original code © ny1u · [AGPL-3.0-only](https://github.com/ny1u/nAmp/blob/v1.0.0/LICENSE) · [Third-party notices](https://github.com/ny1u/nAmp/blob/v1.0.0/THIRD_PARTY_NOTICES.md)
+Original code © ny1u · [AGPL-3.0-only](https://github.com/ny1u/nAmp/blob/v1.0/LICENSE) · [Third-party notices](https://github.com/ny1u/nAmp/blob/v1.0/THIRD_PARTY_NOTICES.md)

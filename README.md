@@ -1,6 +1,6 @@
 # nAmp 1.0 · by ny1u
 
-[Download 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0.0) · [nBundle](https://github.com/ny1u/nBundle) · [Русский](README.ru.md) · [Changes](CHANGELOG.md)
+[Download 1.0](https://github.com/ny1u/nAmp/releases/tag/v1.0) · [nBundle](https://github.com/ny1u/nBundle) · [Русский](README.ru.md) · [Changes](CHANGELOG.md)
 
 ![nAmp interface](docs/interface.png)
 

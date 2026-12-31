@@ -1,6 +1,6 @@
 # nAmp 1.0 · ny1u
 
-[Скачать](https://github.com/ny1u/nAmp/releases/tag/v1.0.0) · [Сборка из исходников](README.md#build-from-source)
+[Скачать](https://github.com/ny1u/nAmp/releases/tag/v1.0) · [Сборка из исходников](README.md#build-from-source)
 
 ![nAmp](docs/interface.png)
 
